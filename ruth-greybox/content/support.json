@@ -1,0 +1,8 @@
+{
+  "isPlaceholder": true,
+  "notice": "PLACEHOLDER. Replace content/support.json with checked local resources before anyone outside the team plays this.",
+  "resources": [
+    { "name": "[Name of a local support service]", "detail": "[How to reach it, and when it is open]" },
+    { "name": "[Name of a second service]", "detail": "[How to reach it, and when it is open]" }
+  ]
+}

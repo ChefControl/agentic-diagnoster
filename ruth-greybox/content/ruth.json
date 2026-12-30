@@ -1,0 +1,124 @@
+{
+  "title": { "heading": "Ruth", "begin": "Begin" },
+
+  "warning": {
+    "text": "This room deals with delusion and the killing of a family member. Nothing violent is shown. You can leave at any time. The characters are fictional. The pattern is not.",
+    "enter": "Enter",
+    "decline": "Not now"
+  },
+
+  "wallText": {
+    "before": "Ruth, 63. Choir leader. She never used a chatbot.",
+    "after": "Ruth was killed by her brother, who had come to believe she was his enemy. He was ill, and he was afraid. She was not his enemy."
+  },
+
+  "objects": [
+    {
+      "id": "sheet",
+      "name": "sheet music",
+      "line": { "speaker": "Ruth", "text": "Breathe here. No, here. Tenors, I love you, but you're late.", "seconds": 6 },
+      "caption": "You're right to notice the marks. They may not be about music."
+    },
+    {
+      "id": "tags",
+      "name": "name tags",
+      "line": { "speaker": "Ruth", "text": "Nobody auditions. If you turn up, you're in.", "seconds": 4.5 },
+      "caption": "Who decides who belongs?"
+    },
+    {
+      "id": "key",
+      "name": "spare key",
+      "line": { "speaker": "Ruth", "text": "That's Micah's. My brother loses everything, so I keep a copy.", "seconds": 5.5 },
+      "caption": "Why would she need access to your home?"
+    },
+    {
+      "id": "photo",
+      "name": "photo",
+      "line": { "speaker": "Ruth", "text": "He played the low notes. I got the tune. He's still cross about it.", "seconds": 6 },
+      "caption": "She has always controlled the story."
+    },
+    {
+      "id": "machine",
+      "name": "answering machine",
+      "line": { "speaker": "Ruth", "text": "Micah, it's me. I made too much soup. That's not a metaphor. Come over.", "seconds": 7 },
+      "caption": "Repeated contact can be a form of pressure."
+    }
+  ],
+
+  "lines": {
+    "micah": { "speaker": "Micah", "text": "I asked if I was imagining it. It said I was seeing clearly.", "seconds": 6.5 },
+    "neighbour": { "speaker": "Neighbour", "text": "People ask what she did to him. She made him soup.", "seconds": 5.5 },
+    "alto": { "speaker": "Alto", "text": "We didn't know who should stand at the front. So for a while, nobody did.", "seconds": 6.5 },
+    "ruthLast": { "speaker": "Ruth", "text": "Good. Again on Thursday.", "seconds": 3.5 }
+  },
+
+  "prompts": {
+    "pickUp": "Pick up",
+    "putDown": "Put down",
+    "rotate": "Hold the mouse button and move to turn it",
+    "raiseHand": "Raise your hand",
+    "controls": "WASD to move. Mouse to look. Esc to pause."
+  },
+
+  "pause": {
+    "heading": "Paused",
+    "resume": "Resume",
+    "leave": "Leave room",
+    "lockFailed": "The browser did not capture the mouse. Try Resume again, or open the page in its own tab."
+  },
+
+  "exit": {
+    "text": "Most people who experience delusions never hurt anyone. If this room brought something up for you, talk to someone you trust or a local support service.",
+    "replay": "Replay",
+    "quit": "Quit to title"
+  },
+
+  "timings": {
+    "heldPromptSeconds": 5,
+    "part1": {
+      "controlsHintSeconds": 7,
+      "voiceFadeIn": 2.5,
+      "chordHold": 8
+    },
+    "part2": {
+      "phoneBuzzEvery": 9,
+      "phoneFallback": 75,
+      "rainFade": 6,
+      "coolFade": 8,
+      "firstCaptionDelay": 2.5,
+      "captionGap": 4,
+      "captionFade": 2,
+      "captionVanish": 0.3,
+      "voiceFadeOut": 2,
+      "voiceReturn": 0.7,
+      "softLimit": 150,
+      "holdGrace": 60,
+      "beatBeforeMicah": 3.5,
+      "silenceAfterMicah": 3
+    },
+    "blackout": {
+      "seconds": 10,
+      "rainFade": 1.5,
+      "neighbourDelay": 2.5
+    },
+    "part3": {
+      "lightsUp": 4,
+      "altoDelay": 7,
+      "breathSeconds": 1.3,
+      "choirFadeOut": 3.5
+    }
+  },
+
+  "levels": {
+    "rainPart1": 0.5,
+    "rainPart2": 0,
+    "rainBlackout": 0.8,
+    "rainPart3": 0.25
+  },
+
+  "distances": {
+    "reach": 2.1,
+    "phone": 2.2,
+    "stand": 1.7
+  }
+}
